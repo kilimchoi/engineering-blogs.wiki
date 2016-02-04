@@ -1,1 +1,0 @@
-* [Cool Ruby Guy](https://github.com/kirillweb)
