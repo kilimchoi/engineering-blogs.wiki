@@ -1,4 +1,4 @@
-Were you to delete the opml file and generate it from scratch, this is a list of corrections you would need to make (or deletions to ignore):
+Were you to delete the opml file and generate it from scratch, here's a list of corrections you would need to make (or deletions to ignore):
 
 ```
 <outline type="rss" text="8th Light" title="8th Light" xmlUrl="http://blog.8thlight.com/feed/atom.xml" htmlUrl="http://blog.8thlight.com/"/>
