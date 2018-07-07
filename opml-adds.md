@@ -1,4 +1,4 @@
-Manual adds on fresh opml (for developers running the generate_opml script from scratch).
+Manual adds when creating a new opml file:
 ```
 <outline type="rss" text="Just Eat" title="Just Eat" xmlUrl="https://tech.just-eat.com/feed/" htmlUrl="https://tech.just-eat.com/"/>
 <outline type="rss" text="Yelp" title="Yelp" xmlUrl="https://engineeringblog.yelp.com/feed.xml" htmlUrl="https://engineeringblog.yelp.com/"/>
